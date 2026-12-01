@@ -6,7 +6,7 @@ Gold prices have fallen sharply. Find which active gold loans now breach the reg
 
 > A live industry project on [JobPrax](https://www.jobprax.com). The client, Suvarna Finance Ltd, and its data are simulated.
 
-> **Status: in progress.** 16 of 50 tasks solved as of 24 Nov 2026. The final report will be added when the project is complete.
+> **Status: in progress.** 31 of 50 tasks solved as of 1 Dec 2026. The final report will be added when the project is complete.
 
 ## Business problem
 
@@ -25,12 +25,12 @@ Management does not know how many active gold loans currently breach the 75% LTV
 - ✅ [Task 1: Size of the loan extract](sql/task-01-size-of-the-loan-extract.sql)
 - ✅ [Task 5: Disbursal period](sql/task-05-disbursal-period.sql)
 - ✅ [Task 9: Loans by status](sql/task-09-loans-by-status.sql)
-- ⏳ [Task 11: Loans by karat](sql/task-11-loans-by-karat.sql)
+- ✅ [Task 11: Loans by karat](sql/task-11-loans-by-karat.sql)
 - ✅ [Task 12: Missing gold weight](sql/task-12-missing-gold-weight.sql)
 
 ## What I did
 
-- Solved 16 of 50 analysis tasks tied to the business requirements
+- Solved 31 of 50 analysis tasks tied to the business requirements
 - Wrote 5 SQL queries, one per task, in [`sql/`](sql)
 - Explored and charted the data in Python, in [`notebook/analysis.ipynb`](notebook/analysis.ipynb)
 
